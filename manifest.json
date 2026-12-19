@@ -1,0 +1,13 @@
+{
+  "key": "github",
+  "name": "GitHub",
+  "version": "0.1.0-alpha.1",
+  "description": "GitHub repositories, pull requests, issues, releases, and workflow runs.",
+  "icon": "ri:github-fill",
+  "entry": "dist/index.js",
+  "dependencies": [],
+  "cuesparkVersion": ">=0.1.0",
+  "updateManifestUrl": "https://raw.githubusercontent.com/cuespark/plugin-github/main/manifest.json",
+  "downloadUrl": "https://github.com/cuespark/plugin-github/releases/download/v0.1.0-alpha.1/plugin-github.zip",
+  "sha256": "9eacabf84f7887a70ea3b5ca9fe9558834271d0eaeccadb76da3e93db901dd08"
+}
