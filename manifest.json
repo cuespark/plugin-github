@@ -9,5 +9,5 @@
   "cuesparkVersion": ">=0.1.0",
   "updateManifestUrl": "https://raw.githubusercontent.com/cuespark/plugin-github/main/manifest.json",
   "downloadUrl": "https://github.com/cuespark/plugin-github/releases/download/v0.1.0-alpha.1/plugin-github.zip",
-  "sha256": "9eacabf84f7887a70ea3b5ca9fe9558834271d0eaeccadb76da3e93db901dd08"
+  "sha256": "18e3cd87cf7c6c2a42b6d7a2e944fc83edf9ba510698c43a01d2db4c191dce43"
 }
